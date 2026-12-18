@@ -1,0 +1,31 @@
+{
+  "client_name": "Northstar Travel Operations",
+  "scenario": "Northstar monitors weather in key traveller destinations to help its support team anticipate disruption and respond with current local conditions.",
+  "items": [
+    {
+      "type": "weather",
+      "city": "Chennai"
+    },
+    {
+      "type": "weather",
+      "city": "London"
+    },
+    {
+      "type": "weather",
+      "city": "Tokyo"
+    },
+    {
+      "type": "weather",
+      "city": "Singapore"
+    },
+    {
+      "type": "weather",
+      "city": "Paris"
+    }
+  ],
+  "preferences": {
+    "units": "celsius",
+    "refresh_interval_seconds": 300,
+    "show_humidity": true
+  }
+}
